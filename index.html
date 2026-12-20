@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Drizzle & Crunch | Christmas Food Fest</title>
+<title>Drizzel & Crunch | Christmas Food Fest</title>
 
 <style>
 *{box-sizing:border-box}
@@ -155,7 +155,7 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
 </button>
 
 <header>
- <div class="logo">🎄 DRIZZLE & CRUNCH 🎄</div>
+ <div class="logo">🎄 DRIZZEL & CRUNCH 🎄</div>
  <div class="tag">A LITTLE CRUNCH. A LOT OF JOY.</div>
  <h1>✨ Welcome, Foodie! ✨</h1>
  <p>Your festive food stop at the food fest.</p>
@@ -171,8 +171,8 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
   <div class="emoji">🌮</div>
   <h3>Taco Crujiente</h3>
   <p>Crunchy, tasty and made to satisfy your cravings.</p>
-  <div class="price">₹50</div>
-  <button onclick="add('Taco Crujiente',50)">
+  <div class="price">₹40</div>
+  <button onclick="add('Taco Crujiente',40)">
    Add to cart +
   </button>
  </div>
@@ -181,8 +181,8 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
   <div class="emoji">🍰</div>
   <h3>Christmas Jar Cake</h3>
   <p>Layers of festive sweetness in every spoonful.</p>
-  <div class="price">₹50</div>
-  <button onclick="add('Christmas Jar Cake',50)">
+  <div class="price">₹60</div>
+  <button onclick="add('Christmas Jar Cake',60)">
    Add to cart +
   </button>
  </div>
@@ -198,14 +198,14 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
 
 <div class="combo">
  <b>🌟 Hungry Duo</b><br>
- 2 Tacos + 1 Jar Cake — <b>₹135</b><br>
- <button onclick="add('Hungry Duo',135)">Add combo +</button>
+ 2 Tacos + 1 Jar Cake — <b>₹130</b><br>
+ <button onclick="add('Hungry Duo',130)">Add combo +</button>
 </div>
 
 <div class="combo">
  <b>🍫 Sweet Tooth Combo</b><br>
- 1 Taco + 2 Jar Cakes — <b>₹135</b><br>
- <button onclick="add('Sweet Tooth Combo',135)">Add combo +</button>
+ 1 Taco + 2 Jar Cakes — <b>₹150</b><br>
+ <button onclick="add('Sweet Tooth Combo',150)">Add combo +</button>
 </div>
 
 <div class="combo">
@@ -232,7 +232,7 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
 </main>
 
 <footer>
- 🎄 Made with ❤️ at Drizzle & Crunch 🎄<br>
+ 🎄 Made with ❤️ at Drizzel & Crunch 🎄<br>
  Thank you for being part of our food fest!
 </footer>
 
@@ -588,7 +588,7 @@ window.confirmOrder=async function(){
    return next+1;
   });
 
-  const assignedOrderNo=Number(txResult.snapshot.val())-1;
+  const assignedOrderNo=Math.max(1,Number(txResult.snapshot.val())-1);
   orderNo=assignedOrderNo;
 
   const orderNoEl=document.getElementById('receiptOrderNo');
