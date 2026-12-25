@@ -212,10 +212,10 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
 
  <div class="card">
   <div class="emoji">🍹</div>
-  <h3>Blue Lagoon</h3>
+  <h3>Blue Curacao</h3>
   <p>Chilled, tangy citrus mojito with a vibrant blue twist.</p>
   <div class="price">₹40</div>
-  <button onclick="add('Blue Lagoon',40)">
+  <button onclick="add('Blue Curacao',40)">
    Add to cart +
   </button>
  </div>
@@ -238,7 +238,7 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
    Mojito
    <select id="cp-mojito" onchange="updateComboPrices()">
     <option value="Classic Strawberry">Classic Strawberry (₹40)</option>
-    <option value="Blue Lagoon">Blue Lagoon (₹40)</option>
+    <option value="Blue Curacao">Blue Curacao (₹40)</option>
    </select>
   </label>
  </div>
@@ -259,7 +259,7 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
   <label>
    Mojito
    <select id="cc-mojito" onchange="updateComboPrices()">
-    <option value="Blue Lagoon">Blue Lagoon (₹40)</option>
+    <option value="Blue Curacao">Blue Curacao (₹40)</option>
     <option value="Classic Strawberry">Classic Strawberry (₹40)</option>
    </select>
   </label>
@@ -289,7 +289,7 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
    Mojito
    <select id="tld-mojito" onchange="updateComboPrices()">
     <option value="Classic Strawberry">Classic Strawberry (₹40)</option>
-    <option value="Blue Lagoon">Blue Lagoon (₹40)</option>
+    <option value="Blue Curacao">Blue Curacao (₹40)</option>
    </select>
   </label>
  </div>
@@ -318,13 +318,13 @@ footer{text-align:center;padding:30px;color:#c6aeb0}
    Mojito 1
    <select id="ff-mojito1" onchange="updateComboPrices()">
     <option value="Classic Strawberry">Classic Strawberry (₹40)</option>
-    <option value="Blue Lagoon">Blue Lagoon (₹40)</option>
+    <option value="Blue Curacao">Blue Curacao (₹40)</option>
    </select>
   </label>
   <label>
    Mojito 2
    <select id="ff-mojito2" onchange="updateComboPrices()">
-    <option value="Blue Lagoon">Blue Lagoon (₹40)</option>
+    <option value="Blue Curacao">Blue Curacao (₹40)</option>
     <option value="Classic Strawberry">Classic Strawberry (₹40)</option>
    </select>
   </label>
@@ -412,7 +412,7 @@ const ITEM_PRICES = {
  "Mexican Taco": 40,
  "Cheesy Paneer Taco": 50,
  "Classic Strawberry": 40,
- "Blue Lagoon": 40
+ "Blue Curacao": 40
 };
 
 function calcComboPrice(tacoIds, mojitoIds, discount){
